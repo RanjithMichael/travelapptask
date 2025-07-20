@@ -7,27 +7,28 @@
   <link rel="stylesheet" href="style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
 </head>
 <body class="font-primary text-secondary">
+
   <!-- Header -->
-  <!-- Header/Navbar Section -->
-<header class="flex justify-between items-center p-6 flex-col gap-2 md:flex-row md:max-w-screen-xl md:mx-auto ">
-  <div>
-    <img src="./assets/Logo.png" alt="logo" class="w-auto h-8">
-  
-  <nav class="space-x-4">
+  <header class="flex justify-between items-center p-6 flex-col gap-2 md:flex-row md:max-w-screen-xl md:mx-auto">
+    <div>
+      <img src="./assets/Logo.png" alt="logo" class="w-auto h-8">
+    </div>
+    <nav class="space-x-4">
       <a href="#">Home</a>
       <a href="#">Explore</a>
       <a href="#">Travel</a>
       <a href="#">Blog</a>
       <a href="#">Contact</a>
-  </nav>
-      <a href class="login-btn">Login</a>
-      <a href class="signup-btn">Sign Up</a>
+    </nav>
+    <div>
+      <a href="#" class="login-btn">Login</a>
+      <a href="#" class="signup-btn">Sign Up</a>
     </div>
-  
-</header>
+  </header>
+
+  <!-- Hero Section -->
   <section class="hero">
     <div class="container hero-content">
       <div class="hero-text">
@@ -38,28 +39,26 @@
       <div class="hero-image">
         <img src="./assets/Image22.png" alt="Hero Image" />
       </div>
-      
-      <div class="box">
-  <h4><i class="fas fa-map-marker-alt"></i> Location <span>▼</span></h4>
-  <p>Where are you going</p>
-</div>
 
-<div class="box">
-  <h4><i class="fas fa-calendar-alt"></i> Date <span>▼</span></h4>
-  <p>When you will go</p>
-</div>
-
-<div class="box">
-  <h4><i class="fas fa-user-friends"></i> Guest <span>▼</span></h4>
-  <p>Number of guests</p>
-</div>
-<button class="orange">Explore Now</button>
-
+      <div class="filters">
+        <div class="box">
+          <h4><i class="fas fa-map-marker-alt"></i> Location <span>▼</span></h4>
+          <p>Where are you going</p>
+        </div>
+        <div class="box">
+          <h4><i class="fas fa-calendar-alt"></i> Date <span>▼</span></h4>
+          <p>When you will go</p>
+        </div>
+        <div class="box">
+          <h4><i class="fas fa-user-friends"></i> Guest <span>▼</span></h4>
+          <p>Number of guests</p>
+        </div>
+        <button class="orange">Explore Now</button>
+      </div>
     </div>
-   
   </section>
 
-
+  <!-- Things Section -->
   <section class="things">
     <div class="container">
       <h2>Things you need <span class="orange">to do</span></h2>
@@ -84,7 +83,7 @@
     </div>
   </section>
 
-  
+  <!-- Deals Section -->
   <section class="deals">
     <div class="container">
       <h2>Exclusive <span class="orange">deals & discounts</span></h2>
@@ -98,7 +97,9 @@
             <p>Spain</p>
             <div class="price"><del>$950</del><span>$850</span></div>
           </div>
-          <div class="deal-card">
+        </div>
+
+        <div class="deal-card">
           <img src="./assets/firenze.png" alt="Firenze" />
           <div class="deal-info">
             <h4>Firenze</h4>
@@ -106,20 +107,24 @@
             <p>Italy</p>
             <div class="price"><del>$850</del><span>$750</span></div>
           </div>
-          <div class="deal-card">
-          <img src="./assets/paris.png" alt="paris" />
+        </div>
+
+        <div class="deal-card">
+          <img src="./assets/paris.png" alt="Paris" />
           <div class="deal-info">
             <h4>Paris</h4>
             <span style="color: #f9b233;">★</span> 4.4
             <p>France</p>
             <div class="price"><del>$699</del><span>$599</span></div>
           </div>
-          <div class="deal-card">
+        </div>
+
+        <div class="deal-card">
           <img src="./assets/london1.png" alt="London" />
           <div class="deal-info">
             <h4>London</h4>
             <span style="color: #f9b233;">★</span> 4.8
-            <p>Uk</p>
+            <p>UK</p>
             <div class="price"><del>$950</del><span>$850</span></div>
           </div>
         </div>
@@ -127,7 +132,7 @@
     </div>
   </section>
 
-  
+  <!-- Vacation Section -->
   <section class="vacation">
     <div class="container">
       <h2>Best <span class="orange">vacation plan</span></h2>
@@ -141,7 +146,7 @@
         </div>
         <div class="vacation-card">
           <img src="./assets/london.png" alt="London" />
-          <h4>London, Uk <span class="orange">$2,42k</span></h4>
+          <h4>London, UK <span class="orange">$2,42k</span></h4>
           <p>7 Days Trip</p>
           <span style="color: #f9b233;">★</span> 4.7
         </div>
@@ -151,13 +156,11 @@
           <p>10 Days Trip</p>
           <span style="color: #f9b233;">★</span> 4.8
         </div>
-        
-        
       </div>
     </div>
   </section>
 
-  
+  <!-- Testimonials -->
   <section class="testimonials">
     <div class="container">
       <h2>What people say <span class="orange"><br/>about us.</span></h2>
@@ -166,18 +169,17 @@
         <img src="./assets/user.png" alt="User"/>
         <blockquote>
           “On the Windows talking painted pasture yet its <br/> express parties use. Sure last upon he same as <br/> knew next. Of believed or diverted no.”
-          <footer><strong>Mike taylor</strong><br/>Lahore, Pakistan</footer>
+          <footer><strong>Mike Taylor</strong><br/>Lahore, Pakistan</footer>
         </blockquote>
       </div>
     </div>
   </section>
 
-  
+  <!-- Blog Section -->
   <section class="blog">
     <div class="container">
       <h2>Get update with <span class="orange">latest blog</span></h2>
       <div class="blog-grid">
-        
         <div class="blog-card">
           <img src="./assets/Image.png" alt="Blog 1"/>
           <h4>The Amazing Difference a <br/> Year of Travelling.</h4>
@@ -185,12 +187,12 @@
         </div>
         <div class="blog-card">
           <img src="./assets/Image (1).png" alt="Blog 2"/>
-          <h4>Travel far enough, you  <br/> meet yourself.</h4>
+          <h4>Travel far enough, you <br/> meet yourself.</h4>
           <p>July 27, 2021</p>
         </div>
         <div class="blog-card">
           <img src="./assets/Image (2).png" alt="Blog 3"/>
-          <h4>How to Save Money While <br/> Visiting Africa .</h4>
+          <h4>How to Save Money While <br/> Visiting Africa.</h4>
           <p>July 27, 2021</p>
         </div>
         <div class="blog-card">
@@ -202,20 +204,18 @@
     </div>
   </section>
 
-  
+  <!-- Subscribe Section -->
   <section class="subscribe">
     <div class="container subscribe-box">
       <h2>Subscribe and get exclusive <br/> deals & offer</h2>
       <form>
-        <input type="email" placeholder="Enter your mail"/>
+        <input type="email" placeholder="Enter your mail" />
         <button type="submit">Subscribe</button>
       </form>
     </div>
   </section>
-  
-  
 
-  
+  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-content">
       <div class="footer-logo">
@@ -223,15 +223,15 @@
         <p>Book your trip in minute, get full <br/> control for much longer.</p>
       </div>
       <div class="social-icons">
-  <a href="#"><i class="fab fa-facebook-f"></i></a>
-  <a href="#"><i class="fab fa-twitter"></i></a>
-  <a href="#"><i class="fab fa-instagram"></i></a>
-</div>
-
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
       <div class="footer-links">
         <div>
           <h5>Company</h5>
-          <ul><li>About</li>
+          <ul>
+            <li>About</li>
             <li>Careers</li>
             <li>Logistic</li>
             <li>Privacy & Policy</li>
@@ -257,6 +257,6 @@
     </div>
     <p class="copyright">Copyright, Trabook 2022. All rights reserved. | Terms & Conditions</p>
   </footer>
-  
 </body>
 </html>
+
